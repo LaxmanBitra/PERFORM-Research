@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the version of this software and benchmark data used in your work."
+title: "PERFORM: Reference Implementation and Benchmark Data for Enterprise Application Performance Engineering"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Bitra"
+    given-names: "Laxman Kumar"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0007-3328-8353"
+repository-code: "https://github.com/LaxmanBitra/PERFORM-Research"
+abstract: "This .NET 10 and SQL Server 2025 reference application includes a deterministic data generator, k6 workloads and run summaries for four controlled experiments on database access and API performance."
+keywords:
+  - performance engineering
+  - database performance
+  - software engineering
+  - load testing

@@ -1,0 +1,22 @@
+StmtText                                                                                                                                                                                                       
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SELECT TOP (20)
+    ActivityEventId,
+    EventType,
+    EventStatus,
+    EventDescription,
+    CreatedDate,
+    ProcessedDate
+FROM dbo.ActivityEvents
+WHERE TransactionId = 50000
+ORDER BY CreatedDate DESC;  
+
+(1 rows affected)
+StmtText                                                                                                                                                                             
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  |--Sort(TOP 20, ORDER BY:([PerformResearch].[dbo].[ActivityEvents].[CreatedDate] DESC))                                                                                            
+       |--Parallelism(Gather Streams)                                                                                                                                                
+            |--Clustered Index Scan(OBJECT:([PerformResearch].[dbo].[ActivityEvents].[PK_ActivityEvents]), WHERE:([PerformResearch].[dbo].[ActivityEvents].[TransactionId]=(50000))) 
+
+(3 rows affected)

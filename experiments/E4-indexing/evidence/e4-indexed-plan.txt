@@ -1,0 +1,21 @@
+StmtText                                                                                                                                                                                                       
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SELECT TOP (20)
+    ActivityEventId,
+    EventType,
+    EventStatus,
+    EventDescription,
+    CreatedDate,
+    ProcessedDate
+FROM dbo.ActivityEvents
+WHERE TransactionId = 50000
+ORDER BY CreatedDate DESC;  
+
+(1 rows affected)
+StmtText                                                                                                                                                                                                       
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  |--Top(TOP EXPRESSION:((20)))                                                                                                                                                                                
+       |--Index Seek(OBJECT:([PerformResearch].[dbo].[ActivityEvents].[IX_ActivityEvents_TransactionId_CreatedDate]), SEEK:([PerformResearch].[dbo].[ActivityEvents].[TransactionId]=(50000)) ORDERED FORWARD) 
+
+(2 rows affected)

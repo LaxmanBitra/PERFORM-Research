@@ -1,0 +1,32 @@
+# Benchmark Run Log
+
+- Run ID:
+- Date/time:
+- Experiment: E1 / E2 / E3 / E4
+- Variant: baseline / intervention
+- Source revision:
+- Dataset seed:
+- Accounts:
+- Transactions:
+- Resources per transaction:
+- Activity events per transaction:
+- SQL Server version:
+- .NET version:
+- OS:
+- CPU:
+- RAM:
+- Storage:
+- API host configuration:
+- Database host configuration:
+- VUs:
+- Warm-up duration:
+- Measured duration:
+- Transaction ID range:
+- Cache policy:
+- Index state:
+- Query Store interval:
+- k6 output file:
+- Actual plan file:
+- STATISTICS IO/TIME capture:
+- Correctness comparison result:
+- Notes/anomalies:
